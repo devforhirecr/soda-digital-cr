@@ -1,0 +1,16 @@
+services:
+  sodadigital:
+    build: .
+    container_name: sodadigital
+    restart: unless-stopped
+    networks:
+      - dokploy-network
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.sodadigital.rule=Host(`sodadigital.devforhire.pro`)"
+      - "traefik.http.routers.sodadigital.entrypoints=web"
+      - "traefik.http.services.sodadigital.loadbalancer.server.port=80"
+
+networks:
+  dokploy-network:
+    external: true

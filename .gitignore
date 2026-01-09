@@ -1,0 +1,16 @@
+node_modules/
+package-lock.json
+dist/
+.astro/
+.env
+.env.local
+.env.production
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.db
+*.db-journal
+readme.MD
